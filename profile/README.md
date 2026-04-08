@@ -1,8 +1,8 @@
 # 🤖 Xilab-Robotics
 
-**Xilab-Robotics** is the Robotics and Intelligent Systems Laboratory of the **Department of Engineering "Enzo Ferrari"** at the **University of Modena and Reggio Emilia (UNIMORE), Italy**.
+**Xilab-Robotics** is a research laboratory at the **Department of Sciences and Methods for Engineering"** of the **University of Modena and Reggio Emilia (UNIMORE), Italy**, specialized in the integrated design of industrial products and highly automated production systems.
 
-We are a multidisciplinary research group focused on advanced robotics, automation, intelligent systems, and human–machine interaction. Our work bridges fundamental research and industrial innovation, contributing to both academic advancement and real-world technological impact.
+XiLab researchers are experts in CAD/CAE design, advanced simulation, industrial robotics, automation, and mechatronic design. Our work bridges fundamental research and industrial innovation, contributing to both academic advancement and real-world technological impact.
 
 🌐 Official Website: [https://www.xilab.unimore.it/](https://www.xilab.unimore.it/)
 
@@ -12,19 +12,12 @@ We are a multidisciplinary research group focused on advanced robotics, automati
 
 Our mission is to:
 
-* Advance cutting-edge research in robotics and intelligent automation
-* Develop innovative technologies and transfer them to industry and society
-* Train students, PhD candidates, and researchers through high-impact projects
-* Foster national and international collaborations with universities, research centers, and industrial partners
+* Advance cutting-edge research in design methods and tools for advanced robotic and automation systems.
+* Develop innovative technologies and transfer them to industry and society.
+* Train students, PhD candidates, and researchers through high-impact projects.
+* Foster national and international collaborations with universities, research centers, and industrial partners.
 
-We aim to create intelligent robotic systems that are robust, adaptive, and capable of operating safely in complex and dynamic environments.
-
----
-
-## 🔬 Research Areas
-
-Our core research topics include:
-
+We aim to create intelligent robotic systems that are precise, efficient, robust, adaptive, and capable of operating safely in complex and dynamic environments.
 
 ---
 
