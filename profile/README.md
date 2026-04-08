@@ -25,11 +25,6 @@ We aim to create intelligent robotic systems that are robust, adaptive, and capa
 
 Our core research topics include:
 
-* Mobile and collaborative robotics
-* Robotic manipulation and adaptive control
-* Intelligent perception and sensor fusion
-* Human–robot interaction and safety
-* Advanced automation systems for industrial and service applications
 
 ---
 
@@ -54,7 +49,7 @@ It may contain:
 
 📧 Prof. Pietro Bilancia: [pietro.bilancia@unimore.it](mailto:pietro.bilancia@unimore.it)
 
-🏫 Department of Engineering "Enzo Ferrari"
+🏫 Department of Sciences and Methods for Engineering (DISMI)
 
 🎓 University of Modena and Reggio Emilia (UNIMORE)
 
