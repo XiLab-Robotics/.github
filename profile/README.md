@@ -1,57 +1,88 @@
-# 🤖 Xilab-Robotics
+<p align="center">
+  <a href="https://www.xilab.unimore.it/"><img src="https://www.xilab.unimore.it/wp-content/uploads/2025/01/Banner_verde_xilab.png" alt="XiLab Robotics — UNIMORE" width="650"></a>
+</p>
 
-**Xilab-Robotics** is a research laboratory at the **Department of Sciences and Methods for Engineering"** of the **University of Modena and Reggio Emilia (UNIMORE), Italy**, specialized in the integrated design of industrial products and highly automated production systems.
+<h1 align="center">XiLab Robotics</h1>
+<p align="center"><strong>Industrial Robotics · Automation · Mechatronics</strong><br>
+Department of Sciences and Methods for Engineering (DISMI)<br>
+University of Modena and Reggio Emilia (UNIMORE), Italy</p>
 
-XiLab researchers are experts in CAD/CAE design, advanced simulation, industrial robotics, automation, and mechatronic design. Our work bridges fundamental research and industrial innovation, contributing to both academic advancement and real-world technological impact.
+<p align="center">
+  <a href="https://www.xilab.unimore.it/">Website</a> ·
+  <a href="https://www.xilab.unimore.it/research-topics/">Research</a> ·
+  <a href="https://www.xilab.unimore.it/laboratories/">Facilities</a> ·
+  <a href="https://github.com/XiLab-Robotics/.github/blob/main/profile/members.md">People</a> ·
+  <a href="https://github.com/orgs/XiLab-Robotics/repositories">Repositories</a>
+</p>
 
-🌐 Official Website: [https://www.xilab.unimore.it/](https://www.xilab.unimore.it/)
+## About us
 
----
+XiLab is a research laboratory at UNIMORE working on the design, simulation, control and experimental validation of robotic and automated manufacturing systems. We combine digital engineering with physical experiments to improve machine performance and develop technologies for industrial applications.
 
-## 🎯 Our Mission
+## Research areas
 
-Our mission is to:
+| Area | Focus |
+| --- | --- |
+| Industrial robotics | Robot programming, motion control, calibration and precision manufacturing |
+| Digital twins and simulation | Virtual commissioning and model-, software- and hardware-in-the-loop methods |
+| Mechatronics and design | Robot architecture, servomechanisms, integrated design and experimental testing |
+| Machine learning | Data-driven modeling, transmission error prediction and motion accuracy compensation |
+| Human–robot collaboration | Manual guidance, collaborative workstations and human factors |
+| Extended reality | Augmented reality, immersive simulation and operator assistance |
 
-* Advance cutting-edge research in design methods and tools for advanced robotic and automation systems.
-* Develop innovative technologies and transfer them to industry and society.
-* Train students, PhD candidates, and researchers through high-impact projects.
-* Foster national and international collaborations with universities, research centers, and industrial partners.
+Explore our [research topics](https://www.xilab.unimore.it/research-topics/) and [industrial services](https://www.xilab.unimore.it/services/).
 
-We aim to create intelligent robotic systems that are precise, efficient, robust, adaptive, and capable of operating safely in complex and dynamic environments.
+## Featured repositories
 
----
+### Research software and datasets
 
-## 🏗 About This Repository
+| Repository | Description |
+| --- | --- |
+| [DeltaRobotDesign](https://github.com/XiLab-Robotics/DeltaRobotDesign) | MATLAB and RecurDyn models for Delta robot design and optimization |
+| [Hand-Guiding-IR-ExtendedWorkspaces](https://github.com/XiLab-Robotics/Hand-Guiding-IR-ExtendedWorkspaces) | Control projects and experimental data for manual guidance of industrial robots and linear axes |
+| [Physics-Informed-Neural-Networks](https://github.com/XiLab-Robotics/Physics-Informed-Neural-Networks) | Machine-learning workflows for rotational transmission error modeling in RV reducers, including research reproduction and physics-informed extensions under development |
 
-This `.github` repository is used to manage the public profile of the **Xilab-Robotics GitHub organization**.
+### Engineering tools
 
-It may contain:
+| Repository | Description |
+| --- | --- |
+| [ATI-FT-Sensor-TwinCAT](https://github.com/XiLab-Robotics/ATI-FT-Sensor-TwinCAT) | Integration and calibration of ATI Delta force/torque sensors in Beckhoff TwinCAT |
+| [TwinCAT---Joystick-Connect](https://github.com/XiLab-Robotics/TwinCAT---Joystick-Connect) | Streaming joystick inputs to a TwinCAT PLC |
 
-* The organization profile README (this document)
-* Contribution guidelines
-* Issue and pull request templates
-* Shared configuration files for our repositories
+## Selected publications
 
----
+A selection of papers by XiLab researchers and collaborators, with links to associated research materials where available.
 
-## 📬 Contact
+| Year | Publication | Research material |
+| --- | --- | --- |
+| 2025 | [An integrated engineering approach for the preliminary design and synthesis of delta robots](https://doi.org/10.1007/s12008-025-02443-y)<br>A. Pandolfi, P. Bilancia, M. Pellicciari — *International Journal on Interactive Design and Manufacturing* | [Code and models](https://github.com/XiLab-Robotics/DeltaRobotDesign) |
+| 2025 | [Enabling Manual Guidance in High-Payload Industrial Robots for Flexible Manufacturing Applications in Large Workspaces](https://doi.org/10.3390/machines13111016)<br>P. Avanzi La Grotta, M. Salami, A. Trentadue, P. Bilancia, M. Pellicciari — *Machines* | [Code and data](https://github.com/XiLab-Robotics/Hand-Guiding-IR-ExtendedWorkspaces) |
+| 2025 | [Online motion accuracy compensation of industrial servomechanisms using machine learning approaches](https://doi.org/10.1016/j.rcim.2024.102838)<br>P. Bilancia, A. Locatelli, A. Tutarini, M. Mucciarini, M. Iori, M. Pellicciari — *Robotics and Computer-Integrated Manufacturing* | [Dataset and models](https://data.mendeley.com/datasets/g8mrry54j8/1) |
+| 2024 | [A method for the assessment and compensation of positioning errors in industrial robots](https://doi.org/10.1016/j.rcim.2023.102622)<br>S. Ferrarini, P. Bilancia, R. Raffaeli, M. Peruzzini, M. Pellicciari — *Robotics and Computer-Integrated Manufacturing* | — |
+| 2022 | [Engineering Method and Tool for the Complete Virtual Commissioning of Robotic Cells](https://doi.org/10.3390/app12063164)<br>R. Raffaeli, P. Bilancia, F. Neri, M. Peruzzini, M. Pellicciari — *Applied Sciences* | — |
+| 2021 | [How to include User eXperience in the design of Human-Robot Interaction](https://doi.org/10.1016/j.rcim.2020.102072)<br>E. Prati, M. Peruzzini, M. Pellicciari, R. Raffaeli — *Robotics and Computer-Integrated Manufacturing* | — |
 
-📧 Prof. Marcello Pellicciari [marcello.pellicciari@unimore.it](mailto:marcello.pellicciari@unimore.it)
+Further publications can be found in the [UNIMORE institutional research archive](https://iris.unimore.it/).
 
-📧 Prof. Roberto Raffaeli: [roberto.raffaeli@unimore.it](mailto:roberto.raffaeli@unimore.it)
+## Laboratory and facilities
 
-📧 Prof. Pietro Bilancia: [pietro.bilancia@unimore.it](mailto:pietro.bilancia@unimore.it)
+<p align="center">
+  <a href="https://www.xilab.unimore.it/laboratories/"><img src="https://www.xilab.unimore.it/wp-content/uploads/2025/01/RoboticLab-1-1024x576.jpg" alt="XiLab robotic laboratory at Tecnopolo di Carpi" width="700"></a>
+</p>
 
-🏫 Department of Sciences and Methods for Engineering (DISMI)
+Our experimental facilities at Tecnopolo di Carpi include:
 
-🎓 University of Modena and Reggio Emilia (UNIMORE)
+- KUKA KR210 and FANUC ARC Mate industrial robots, ABB GoFa collaborative robot and a 6 m linear track.
+- Test rigs for rotary servomechanisms and linear direct-drive motors.
+- FARO laser tracker, Renishaw ballbar and laser interferometer, and ATI force/torque sensors.
+- Beckhoff, Bosch Rexroth and Hiwin automation and motion technologies.
 
-For more information about our projects, publications, and collaborations, please visit our official website.
+[More about the laboratory](https://www.xilab.unimore.it/laboratories/). Images: official XiLab website.
 
----
+## People and collaboration
 
-## 🚀 Join Us
+We work with universities, research institutions and industrial partners on national and European research projects.
 
-If you are a student, researcher, or industry partner interested in robotics and intelligent systems, explore our repositories and feel free to connect with us.
+Meet our [team and contacts](https://github.com/XiLab-Robotics/.github/blob/main/profile/members.md), or visit the [official people page](https://www.xilab.unimore.it/chi-siamo/).
 
-We welcome collaborations, research proposals, and open innovation initiatives.
+**Department of Sciences and Methods for Engineering (DISMI)** · University of Modena and Reggio Emilia · Reggio Emilia and Carpi, Italy.
